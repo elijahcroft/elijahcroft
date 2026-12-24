@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Elijah Croft &mdash; Resume</title>
+<style>
+@page { size: letter; margin: 0.40in 0.52in; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+body {
+  font-family: "Liberation Serif", "Times New Roman", Times, serif;
+  font-size: 9.9pt;
+  line-height: 1.25;
+  color: #111;
+  background: #fff;
+}
+
+/* ---------- header ---------- */
+header { text-align: center; margin-bottom: 6pt; }
+
+h1 {
+  font-size: 21.5pt;
+  font-weight: 400;
+  letter-spacing: 0.055em;
+  line-height: 1;
+  margin-bottom: 4.5pt;
+}
+
+.contact {
+  font-size: 9.2pt;
+  color: #26262b;
+  letter-spacing: 0.005em;
+}
+.contact a { color: inherit; text-decoration: none; }
+.contact .sep { color: #999; padding: 0 4.5pt; }
+
+/* ---------- sections ---------- */
+h2 {
+  font-size: 9.6pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #000;
+  border-bottom: 0.9pt solid #1a1a1a;
+  padding-bottom: 1.6pt;
+  margin: 8pt 0 4.2pt;
+}
+section:first-of-type h2 { margin-top: 4pt; }
+
+/* ---------- entries ---------- */
+.entry { margin-bottom: 5.4pt; }
+.entry:last-child { margin-bottom: 0; }
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10pt;
+}
+
+.title  { font-weight: 700; font-size: 10.4pt; }
+.meta   { font-style: italic; font-size: 9.7pt; color: #2a2a2a; }
+.when   { font-size: 9.5pt; color: #2a2a2a; white-space: nowrap; font-variant-numeric: lining-nums; }
+.where  { font-style: italic; font-size: 9.5pt; color: #2a2a2a; white-space: nowrap; }
+
+.row + .row { margin-top: 0.6pt; }
+
+/* project line: name | stack | links */
+.stack { font-style: italic; color: #2a2a2a; font-weight: 400; font-size: 9.8pt; }
+.award { font-style: italic; color: #2a2a2a; font-weight: 400; font-size: 9.8pt; }
+.pipe  { color: #aaa; padding: 0 3.5pt; font-weight: 400; }
+.link  { color: #1a1a1a; text-decoration: none; font-weight: 700; border-bottom: 0.5pt solid #bbb; }
+
+/* ---------- bullets ---------- */
+ul { list-style: none; margin: 2pt 0 0 0; }
+li {
+  position: relative;
+  padding-left: 10pt;
+  margin-bottom: 1.1pt;
+  /* run wrapped lines flush to both edges so no line trails off into white space */
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: none;
+}
+li:last-child { margin-bottom: 0; }
+li::before {
+  content: "\2013";
+  position: absolute;
+  left: 0;
+  color: #444;
+}
+li b, li strong { font-weight: 700; }
+
+/* ---------- skills ---------- */
+.skills { margin-top: 1pt; }
+.skills div { margin-bottom: 1.6pt; }
+.skills div:last-child { margin-bottom: 0; }
+.skills b { font-weight: 700; }
+
+
+/* Max-coverage single page: all eight projects. Density knobs only --
+   every rule here overrides resume.css, none of them add new structure. */
+@page { margin: 0.34in 0.46in; }
+
+body { font-size: 9.5pt; line-height: 1.19; }
+
+h2 { margin: 6pt 0 3.2pt; }
+section:first-of-type h2 { margin-top: 3pt; }
+
+header { margin-bottom: 4.5pt; }
+h1 { font-size: 19.5pt; margin-bottom: 3.5pt; }
+.contact { font-size: 8.9pt; }
+
+.entry { margin-bottom: 3.6pt; break-inside: avoid; }
+ul { margin-top: 1.2pt; }
+li { margin-bottom: 0.6pt; }
+
+.title { font-size: 10pt; }
+.skills div { margin-bottom: 1.0pt; }
+</style>
+</head><body>
+<header>
+  <h1>Elijah Croft</h1>
+  <div class="contact"><span>Long Beach, CA</span><span class="sep">&middot;</span><a href="mailto:elijahcroft49@gmail.com">elijahcroft49@gmail.com</a><span class="sep">&middot;</span><a href="https://linkedin.com/in/elijah-croft-1199212b5">LinkedIn</a><span class="sep">&middot;</span><a href="https://github.com/elijahcroft">github.com/elijahcroft</a><span class="sep">&middot;</span><a href="https://elijahcroft.com">elijahcroft.com</a></div>
+
+</header>
+
+<section><h2>Education</h2>
+<div class="entry"><div class="row"><div class="title">California State University, Fullerton</div><div class="where">Fullerton, CA</div></div><div class="row"><div class="meta">B.S. Computer Science &amp; B.A. Philosophy (Double Major)</div><div class="when">Expected May 2028</div></div><ul>
+<li>Undergraduate research in AI ethics; presented a panel on fairness, accountability, and bias in algorithmic decision-making.</li></ul></div></section>
+
+<section><h2>Experience</h2>
+<div class="entry"><div class="row"><div class="title">Software Engineer (Contract)</div><div class="when">May 2025 &ndash; Present</div></div><div class="row"><div class="meta">2E4ME</div><div class="where">Newport Beach, CA</div></div><ul>
+<li>Shipped the full-stack scheduling platform (Next.js, TypeScript, PostgreSQL) now coordinating <b>20+ instructors and 70+ students</b>, retiring a manual spreadsheet process that cost staff hours every term.</li>
+<li>Wrote its <b>constraint solver</b>, placing students by ranked preference, class size, and keep-apart rules; a property test over <b>500 random schedules</b> checks that no hard rule is ever broken.</li></ul></div>
+<div class="entry"><div class="row"><div class="title">Programming &amp; Robotics Teacher</div><div class="when">Aug 2025 &ndash; Present</div></div><div class="row"><div class="meta">2E4ME</div><div class="where">Newport Beach, CA</div></div><ul>
+<li>Plan and teach programming and robotics classes, including lessons built around VEX IQ robots.</li></ul></div>
+<div class="entry"><div class="row"><div class="title">Robotics Coach &amp; Programming Instructor</div><div class="when">Mar 2025 &ndash; Dec 2026</div></div><div class="row"><div class="meta">Magikid Robotics Lab</div><div class="where">Tustin, CA</div></div><ul>
+<li>Coached a team of 10 to two <b>VEX AI World Championship</b> finishes (18th and 8th against international fields) and a first-place win at the VEX AI International Open at UC Berkeley, owning code review, autonomous strategy, and match-day debugging.</li>
+<li>Architected the autonomous stack: a <b>Markov Decision Process</b> policy cutting path-planning errors <b>80%</b>, fed by <b>YOLOv11</b> vision.</li>
+<li>Taught students the end-to-end <b>Stanford BEHAVIOR-1K Challenge</b> pipeline, from simulation to training our entry on <b>RunPod</b> GPUs.</li>
+<li>Modernized the VEX IQ curriculum with printable step-by-step build booklets generated by <b>IQDraw</b>, a tool I built for it.</li></ul></div></section>
+
+<section><h2>Projects</h2>
+<div class="entry"><div class="row"><div><span class="title">Mini Motorways Route Optimizer</span><span class="pipe">|</span><span class="stack">Python, NumPy, Pillow</span><span class="pipe">|</span><a class="link" href="https://github.com/elijahcroft/mini_motorways_optimization">GitHub</a></div><div class="when">2026</div></div><ul>
+<li>Modeled house-to-store assignment as a <b>min-cost flow</b> (successive shortest paths, Johnson potentials) under per-store capacity caps, building the cost matrix in <i>S</i> Dijkstra sweeps instead of <i>H</i>&times;<i>S</i> &mdash; provably optimal, not greedy.</li>
+<li>Routed roads with a <b>Steiner-forest heuristic</b> over free existing tarmac, then rip-up-and-reroute and reassignment passes to a fixed point: <b>42&ndash;84% fewer road tiles</b>, traffic-shaded so chokepoints surface; a screenshot-to-board vision pipeline re-plans the live game.</li></ul></div>
+<div class="entry"><div class="row"><div><span class="title">Agent Poker &mdash; LLM Agents Under Imperfect Information</span><span class="pipe">|</span><span class="stack">Python, unittest &mdash; no runtime dependencies</span><span class="pipe">|</span><a class="link" href="https://github.com/elijahcroft/agent-poker">GitHub</a></div><div class="when">2026</div></div><ul>
+<li>Reproducible harness for LLM agents under imperfect information: no-limit <b>Hold'em</b>, plus Kuhn poker for its exact equilibrium.</li>
+<li>Scored policies by <b>exact best-response search</b> over the game tree, not simulation; cut token cost <b>3&times;</b> via prompt caching; <b>182 tests</b>.</li></ul></div>
+<div class="entry"><div class="row"><div><span class="title">evosim &mdash; Individual-Based Evolution Simulator</span><span class="pipe">|</span><span class="stack">Python, NumPy, pytest</span><span class="pipe">|</span><a class="link" href="https://github.com/elijahcroft/evolutionsim">GitHub</a></div><div class="when">2026</div></div><ul>
+<li>Wrote a <b>7,700-line agent-based simulation</b> in which each organism is a discrete individual with a diploid genome, resolving energy, foraging, predation, and reproduction per tick across a world of depth-attenuated light, thermal gradients, and nutrients.</li>
+<li>Detected speciation automatically and recorded full phylogeny; runs reproduce bit-for-bit from <i>(config, seed)</i> under <b>19 test modules</b>.</li></ul></div>
+<div class="entry"><div class="row"><div><span class="title">DormDash &mdash; Autonomous Dorm Delivery Robot</span><span class="pipe">|</span><span class="stack">C, Python, Zephyr RTOS, ROS2, Raspberry Pi 5</span><span class="pipe">|</span><a class="link" href="https://github.com/elijahcroft/DormDash">GitHub</a></div><div class="when">Fall 2025</div></div><ul>
+<li>Autonomous hallway delivery robot: a <b>ROS2</b> graph on a Pi 5 over <b>Zephyr RTOS</b> firmware in C running <b>PID</b> motor control.</li>
+<li>Bridged MCU and Pi over <b>Zenoh</b>, designed the 12V Li-ion power path and CAD chassis, and shipped a Next.js delivery queue.</li></ul></div>
+<div class="entry"><div class="row"><div><span class="title">PPP Simulator</span><span class="pipe">|</span><span class="award">Best Use of ArcGIS, FullyHacks 2026</span><span class="pipe">|</span><span class="stack">Next.js, TypeScript, ArcGIS SDK</span><span class="pipe">|</span><a class="link" href="https://polutionpath.vercel.app/">Demo</a><span class="pipe">&middot;</span><a class="link" href="https://github.com/elijahcroft/FullyHacks2026">GitHub</a></div><div class="when">Apr 2026</div></div><ul>
+<li>Browser ocean-drift simulator advecting spills through real <b>ArcGIS</b> ocean-current vector fields, with marine-hazard overlays.</li></ul></div>
+<div class="entry"><div class="row"><div><span class="title">MixSafe</span><span class="pipe">|</span><span class="stack">Next.js, TypeScript, Tailwind CSS, Django</span><span class="pipe">|</span><a class="link" href="https://mixsafe.org">Live</a><span class="pipe">&middot;</span><a class="link" href="https://elijahcroft.com/mixsafe">Design</a></div><div class="when">Oct 2024 &ndash; Present</div></div><ul>
+<li>Built and deployed a harm-reduction platform serving <b>2,000+ weekly users</b>, on a structured interaction database backing real-time lookup of substance combinations and their effects.</li>
+<li>Run all branding and Instagram promotion solo (<b>1M+ views</b>): logo, <b>23 campus flyers</b>, QR-coded stickers.</li></ul></div></section>
+
+<section><h2>Technical Skills</h2><div class="skills"><div><b>Languages:</b> Python, C++, TypeScript/JavaScript, Java, C, Scala, SQL</div><div><b>Frameworks:</b> React, Next.js, Node/Express, Django, Tailwind CSS, pytest</div><div><b>ML &amp; Modeling:</b> LLM agents, prompt caching, NumPy, YOLOv11, MDPs, agent-based simulation, combinatorial optimization</div><div><b>Systems &amp; Embedded:</b> ROS2, LiDAR SLAM &amp; localization, Raspberry Pi 4/5, Jetson Orin Nano, Li-ion power &amp; BMS, CAD, VEX V5/IQ</div><div><b>Tools:</b> Git, Docker, Linux, Bash, Make, GitHub Actions, Playwright, REST &amp; GraphQL APIs</div><div><b>Coursework:</b> Data Structures, Object-Oriented Programming, Software Engineering, Database Systems, Compilers, AI Ethics</div></div></section>
+</body></html>

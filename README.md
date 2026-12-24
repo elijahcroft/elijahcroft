@@ -8,6 +8,8 @@
 ## Resume
 **[View my resume (PDF)](https://github.com/elijahcroft/elijahcroft/blob/main/Elijah_Croft_Resume.pdf)** or [download it](https://github.com/elijahcroft/elijahcroft/raw/main/Elijah_Croft_Resume.pdf).
 
+**[Software engineering version (PDF)](https://github.com/elijahcroft/elijahcroft/blob/main/Elijah_Croft_Resume_Engineer.pdf)** or [download it](https://github.com/elijahcroft/elijahcroft/raw/main/Elijah_Croft_Resume_Engineer.pdf).
+
 ## Get in Touch 
 - **Email:** elijahcroft49@csu.fullerton.edu
 - **LinkedIn:** https://www.linkedin.com/in/elijah-croft-1199212b5/
