@@ -5,6 +5,6 @@
 </picture>
 </p>
 
-<p><img src="art/friends.webp" width="480" alt="Me and two friends smiling behind a laptop in a busy classroom"></p>
+<p><img src="art/friends.webp" width="480" alt="Me and two friends smiling behind a laptop in a busy classroom"> <img src="cat_coffee-removebg-preview.png" width="240" alt="A sleepy cat holding a mug of coffee"></p>
 
 [Website](https://elijahcroft.com) · [Résumé](https://github.com/elijahcroft/elijahcroft/blob/main/Elijah_Croft_Resume.pdf) · [Software engineering résumé](https://github.com/elijahcroft/elijahcroft/blob/main/Elijah_Croft_Resume_Engineer.pdf) · [Email](mailto:elijahcroft49@csu.fullerton.edu) · [LinkedIn](https://www.linkedin.com/in/elijah-croft-1199212b5/)
