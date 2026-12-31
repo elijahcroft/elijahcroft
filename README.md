@@ -1,6 +1,6 @@
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="art/window-night-phone.png">
+  <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="art/window-night-zzz.png">
   <source media="(prefers-color-scheme: dark)" srcset="art/window-night.svg">
   <source media="(min-width: 768px)" srcset="art/window-day.svg">
   <img src="art/window-day-phone.png" width="100%" alt="Elijah Croft. Light from a window falls on a wall, with the shadows of a cat, a chess pawn, a Rubik's cube on some books, and a plant.">
