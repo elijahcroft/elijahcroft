@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" role="img" aria-label="Elijah Croft"><style>@keyframes sway{from{transform:rotate(-.5deg)}to{transform:rotate(1deg)}}
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1280" viewBox="0 0 1280 640" role="img" aria-label="Elijah Croft"><style>@keyframes sway{from{transform:rotate(-.5deg)}to{transform:rotate(1deg)}}
 @keyframes tail{0%,55%{transform:rotate(0)}100%{transform:rotate(-13deg)}}
 @keyframes breathe{from{transform:scaleY(.965)}to{transform:scaleY(1.03)}}
 @keyframes z{0%{opacity:0;transform:translate(0,14px)}25%,60%{opacity:1}100%{opacity:0;transform:translate(16px,-26px)}}
